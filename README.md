@@ -55,7 +55,7 @@ curl http://localhost:7070/status
 curl http://localhost:7070/incidents
 ```
 
-## Possible extensions (good talking points for interviews)
+## Possible extensions (Future Improvements)
 - Persist metrics to MySQL instead of in-memory history (straightforward
   swap: replace the `Deque<Reading>` writes with a JDBC insert)
 - Send real alerts (email/Slack webhook) when an incident opens
